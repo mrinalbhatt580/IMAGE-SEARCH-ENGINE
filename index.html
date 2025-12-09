@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Image Search Engine</title>
+</head>
+<body>
+    <header>
+    <h1>Image Search Engine</h1>
+
+    <div class="theme-toggle-wrapper">
+        <span id="theme-label">Light Mode</span>
+        <label class="theme-switch">
+            <input type="checkbox" id="theme-toggle">
+            <span class="slider"></span>
+        </label>
+    </div>
+    </header>
+
+    <form id="search-form">
+        <input type="text" id="search-box" placeholder="Search images..." />
+        <button type="button" id="voice-btn" title="Voice Search">🎤</button>
+        <button type="submit" id="search-btn">Search</button>
+        <button type="button" id="history-toggle" class="history-btn">⏱ History</button>
+    </form>
+
+    <ul id="search-history" class="history-dropdown"></ul>
+
+    <div id="search-result"></div>
+
+    <!-- ✅ IMAGE MODAL -->
+    <div id="image-modal" class="modal">
+        <div class="modal-content">
+            <span id="modal-close" class="close-btn">&times;</span>
+
+            <img id="modal-img" src="" alt="Preview">
+
+            <div class="modal-info">
+                <p id="modal-user"></p>
+                <button id="modal-download" class="download-big">⬇ Download</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ✅ CIRCULAR INFINITE SCROLL LOADER (NEW) -->
+    <div id="loader" class="loader"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
